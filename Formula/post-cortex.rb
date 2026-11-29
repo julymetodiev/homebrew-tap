@@ -5,18 +5,18 @@ class PostCortex < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/julymetodiev/post-cortex/releases/download/v0.7.1/pcx-x86_64-apple-darwin"
-      sha256 "026bf364a9ae599177eae78ead6ed082a1afb6d60075540915bcb48cd7f11f77"
+      url "https://github.com/julymetodiev/post-cortex/releases/download/v0.7.12/pcx-x86_64-apple-darwin"
+      sha256 "ba1b93177a7b156b0b52f668337eba72d3793b3577dbdd02186e922bbeba6746"
     else
-      url "https://github.com/julymetodiev/post-cortex/releases/download/v0.7.1/pcx-aarch64-apple-darwin"
-      sha256 "afb3ee033d849c80e5f2987838e61ec618f5e6a68040628aa090c700b7b11f8f"
+      url "https://github.com/julymetodiev/post-cortex/releases/download/v0.7.12/pcx-aarch64-apple-darwin"
+      sha256 "b208574a282adcea1b41ae40e9006efc7441835641eb164be938f9330b61f91c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/julymetodiev/post-cortex/releases/download/v0.7.1/pcx-x86_64-unknown-linux-gnu"
-      sha256 "807aa1da545ce68c50deab2d34d3f1851f0caab9e1e857a7f35f5c48a04ebe7d"
+      url "https://github.com/julymetodiev/post-cortex/releases/download/v0.7.12/pcx-x86_64-unknown-linux-gnu"
+      sha256 "8c03f8ad755f347dda0cb5950e18aa30ba46269dc41d6bd3b5b43713b00f93d2"
     end
   end
 
