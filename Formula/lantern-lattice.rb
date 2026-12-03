@@ -5,23 +5,23 @@ class LanternLattice < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.2/latt-v0.6.2-aarch64-apple-darwin.tar.gz"
-      sha256 "164f7185a2fcd13a79da98c26c9989fb717e796e260ac36dc27ce91f479410d5"
+      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.3/latt-v0.6.3-aarch64-apple-darwin.tar.gz"
+      sha256 "2a4cfe651e49c0736565be6b738940152ab926b7f0eaad3c9d4af0a7c87d7604"
     end
     on_intel do
-      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.2/latt-v0.6.2-x86_64-apple-darwin.tar.gz"
-      sha256 "64b9c1e02983cc96b38fa878e7f150ce5f640880d024fcecc4d2cb3b61381ad5"
+      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.3/latt-v0.6.3-x86_64-apple-darwin.tar.gz"
+      sha256 "5f06fb0a01c3a2d95658147c17b655723bd11c803f7fbeeb16cc4d765b3d892d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.2/latt-v0.6.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0cb62b414eb774dea40d2e403def713a3b08dab5ab9bc9dd0c15a02ea75daf0a"
+      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.3/latt-v0.6.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "818a56f4cb27b825410c9ed8479877c69c55f9210af2cad7fb308a2620eee05f"
     end
     on_intel do
-      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.2/latt-v0.6.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "00c3b32f094fe38a25052b422efbbb1958e83ae74986310242ab73cbebd4a94c"
+      url "https://github.com/julymetodiev/lantern-lattice/releases/download/v0.6.3/latt-v0.6.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2351cb93c725ba2d41c18686727fe34b19b94ae32993167cd24f17a3ad868237"
     end
   end
 
